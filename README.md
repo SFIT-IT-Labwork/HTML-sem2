@@ -1,0 +1,49 @@
+# HTML
+
+Practical solutions, lab experiments, and reference implementations for Semester 2 HTML.
+
+<!-- REPOSITORY_ANALYTICS_START -->
+### Repository Insights
+
+<p align="center">
+  <img src=".github/analytics/metrics.svg" alt="Repository Metrics" width="100%">
+</p>
+<br><br>
+
+<p align="center">
+  <img src=".github/analytics/hall-title.svg" alt="Hall of Appreciation" width="620">
+</p>
+
+<p align="center">
+  <img src=".github/analytics/hall-banner.svg" alt="Hall of Appreciation Banner" width="100%">
+</p>
+<!-- REPOSITORY_ANALYTICS_END -->
+
+---
+
+### Support & Contribute
+
+If this repository helps your studies, practicals, or reference work, support the project:
+
+<p align="left">
+  <a href="https://github.com/SFIT-IT-Labwork/HTML-sem2/stargazers">
+    <img src=".github/analytics/assets/star.svg" alt="Star Repository" height="36" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/SFIT-IT-Labwork/HTML-sem2/fork">
+    <img src=".github/analytics/assets/fork.svg" alt="Fork Project" height="36" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/shivampimple29">
+    <img src=".github/analytics/assets/follow.svg" alt="Follow @shivampimple29" height="36" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/SFIT-IT-Labwork/HTML-sem2/issues">
+    <img src=".github/analytics/assets/doubt.svg" alt="Ask a Doubt" height="36" />
+  </a>
+</p>
+
+```bash
+# Clone this repository
+git clone https://github.com/SFIT-IT-Labwork/HTML-sem2.git
+```
